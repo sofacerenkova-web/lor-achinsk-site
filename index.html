@@ -1654,7 +1654,7 @@ img[src*="audiometr"]{object-position:58% 55%}
   <a class="btn btn-red cb-btn" href="tel:+79082159211">Позвонить</a>
 </div>
 <div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
-  <p>Мы используем необходимые файлы cookie для работы сайта. Карта Яндекса может сохранять свои cookie — она загрузится, если вы согласитесь. Подробнее в <a href="cookies.html">политике cookie</a> и <a href="privacy.html">политике обработки персональных данных</a>.</p>
+  <p>Мы используем необходимые cookie для работы сайта, а с вашего согласия — Яндекс Метрику для анализа посещаемости и карту Яндекса. Подробнее в <a href="cookies.html">политике cookie</a> и <a href="privacy.html">политике обработки персональных данных</a>.</p>
   <div class="ck-btns"><button class="btn btn-red btn-sm" type="button" id="cookie-ok">Принять</button><button class="btn btn-ghost btn-sm" type="button" id="cookie-min">Только необходимые</button></div>
 </div>
 
@@ -1877,10 +1877,13 @@ img[src*="audiometr"]{object-position:58% 55%}
   // cookie consent + map
   var ck = document.getElementById('cookie'), key = 'lor_cookie_v2', mb = document.getElementById('map-load');
   function loadMap(){ var f=document.querySelector('.map iframe[data-src]'); if(f){ f.src=f.getAttribute('data-src'); f.removeAttribute('data-src'); } if(mb) mb.hidden=true; }
+  // Яндекс Метрика: укажите номер счётчика — загрузится только после «Принять»
+  var YM_ID = '';
+  function loadMetrika(){ if (!YM_ID || window.ym) return; (function(m,e,t,r,i,k,a){m[i]=m[i]||function(){(m[i].a=m[i].a||[]).push(arguments)};m[i].l=1*new Date();k=e.createElement(t),a=e.getElementsByTagName(t)[0],k.async=1,k.src=r,a.parentNode.insertBefore(k,a)})(window,document,'script','https://mc.yandex.ru/metrika/tag.js','ym'); window.ym(+YM_ID,'init',{clickmap:true,trackLinks:true,accurateTrackBounce:true,webvisor:true}); }
   function choice(){ try { return localStorage.getItem(key); } catch(e){ return null; } }
-  function save(v){ try { localStorage.setItem(key,v); } catch(e){} ck.hidden = true; if (v==='all') loadMap(); }
+  function save(v){ try { localStorage.setItem(key,v); } catch(e){} ck.hidden = true; if (v==='all') { loadMap(); loadMetrika(); } }
   var c = choice();
-  if (c==='all') loadMap();
+  if (c==='all') { loadMap(); loadMetrika(); }
   if (!c) setTimeout(function(){ ck.hidden = false; }, document.getElementById('intro') ? 4200 : 1200);
   document.getElementById('cookie-ok').addEventListener('click', function(){ save('all'); });
   document.getElementById('cookie-min').addEventListener('click', function(){ save('necessary'); });
