@@ -1184,6 +1184,64 @@ img[src*="audiometr"]{object-position:58% 55%}
 #methods img[src*="procedura-vzroslyi"]{object-position:62% 28%}
 #methods img[src*="last-lor-komplekt"]{object-position:70% 75%}
 #methods img[src*="apparat-s-flakonami"]{object-position:45% 55%}
+/* v28: «Аппаратное лечение» — вкладки + светлая карточка */
+#methods .sec-head{margin-bottom:40px}
+.mt{display:grid;grid-template-columns:320px minmax(0,1fr);gap:24px;align-items:start}
+.mt-tabs{display:flex;flex-direction:column;gap:8px;position:sticky;top:110px}
+.mt-tab{display:flex;align-items:center;gap:16px;width:100%;text-align:left;padding:12px;border-radius:20px;border:1px solid rgba(255,255,255,.14);background:rgba(255,255,255,.06);color:#fff;cursor:pointer;transition:background .3s cubic-bezier(.22,1,.36,1),border-color .3s,transform .3s cubic-bezier(.22,1,.36,1)}
+.mt-tab:hover{background:rgba(255,255,255,.12)}
+.mt-tab:active{transform:scale(.98)}
+.mt-tab:focus-visible{outline:2px solid #D8C3A0;outline-offset:2px}
+.mt-tab[aria-selected="true"]{background:#F5F3EE;border-color:#F5F3EE;color:#16212A}
+.mt-thumb{flex:none;width:56px;height:56px;border-radius:14px;overflow:hidden;background:radial-gradient(120% 90% at 50% 40%,#fff 0%,#E9E1D2 100%);display:grid;place-items:center}
+.mt-thumb img{width:100%;height:100%;object-fit:contain;padding:4px;box-sizing:border-box;mix-blend-mode:multiply}
+.mt-thumb img[src*="apparat-s-flakonami"],.mt-thumb img[src*="last-lor-komplekt"]{object-fit:cover;padding:0;mix-blend-mode:normal}
+.mt-tt{display:flex;flex-direction:column;gap:2px;min-width:0}
+.mt-tab .mt-num{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.06em;color:#D8C3A0}
+.mt-tab[aria-selected="true"] .mt-num{color:#1F5C59}
+.mt-name{font-family:var(--serif);font-weight:600;font-size:18px;line-height:24px;letter-spacing:-0.01em}
+.mt-tag{font-size:13px;line-height:18px;opacity:.72}
+.mt-panel{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:40px;background:#F5F3EE;color:#16212A;border-radius:32px;padding:32px;box-shadow:0 32px 64px -32px rgba(4,24,22,.55)}
+.mt-panel[hidden]{display:none}
+.mt-in{animation:mtIn .5s cubic-bezier(.22,1,.36,1)}
+@keyframes mtIn{from{opacity:0;transform:translateY(12px)}to{opacity:1;transform:none}}
+@media (prefers-reduced-motion:reduce){.mt-in{animation:none}}
+#methods .mt-photos{display:flex;flex-direction:column;gap:8px;align-self:start;position:sticky;top:110px}
+#methods .mt-panel .gitem{box-shadow:none;background:#E9E1D2}
+#methods .mt-panel .m-main{aspect-ratio:4/5;border-radius:20px}
+#methods .mt-panel .m-thumbs{grid-template-columns:repeat(3,minmax(0,1fr))}
+.mt-head{display:flex;flex-direction:column;gap:4px;margin-bottom:20px}
+.mt-head .mt-num{font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;color:#1F5C59}
+.mt-head h3{margin:0;font-family:var(--serif);font-weight:600;font-size:36px;line-height:40px;letter-spacing:-0.025em;color:#16212A}
+.mt-sub{margin:0;font-size:16px;line-height:24px;color:#5B6670}
+#methods .mt-panel .m-desc{color:#2C3A44;font-size:16px;line-height:26px;max-width:none}
+#methods .mt-panel .m-desc b{color:#16212A;font-weight:600}
+#methods .mt-panel .m-desc .m-sub{color:#16212A}
+#methods .mt-panel .m-desc li::before{background:#1F5C59}
+.mt-ind{margin:24px 0;padding:20px 24px;border-radius:20px;background:#fff;border:1px solid #E6DFD2}
+.mt-label{display:block;font-size:12px;line-height:16px;font-weight:600;letter-spacing:.08em;text-transform:uppercase;color:#1F5C59;margin-bottom:8px}
+.mt-ind p{margin:0;font-size:15px;line-height:24px;color:#2C3A44}
+.mt-ind b{color:#16212A;font-weight:600}
+.mt-link{display:inline-flex;align-items:center;gap:8px;font-weight:600;color:#1F5C59;text-decoration:none;padding:12px 16px;border-radius:999px;border:1px solid #CFE0DC;transition:background .3s,transform .3s cubic-bezier(.22,1,.36,1)}
+.mt-link:hover{background:#E7F0EE}
+.mt-link .ico{transition:transform .3s cubic-bezier(.22,1,.36,1)}
+.mt-link:hover .ico{transform:translateX(4px)}
+@media (max-width:1100px){.mt{grid-template-columns:260px minmax(0,1fr)}.mt-panel{grid-template-columns:1fr;gap:24px}#methods .mt-photos{position:static}#methods .mt-panel .m-main{aspect-ratio:16/10}}
+@media (max-width:900px){
+ .mt{grid-template-columns:1fr;gap:16px}
+ .mt-tabs{position:static;flex-direction:row;overflow-x:auto;scroll-snap-type:x mandatory;margin:0 -16px;padding:0 16px 4px;scrollbar-width:none}
+ .mt-tabs::-webkit-scrollbar{display:none}
+ .mt-tab{flex:none;width:auto;scroll-snap-align:start;padding:8px 16px 8px 8px;gap:12px}
+ .mt-thumb{width:40px;height:40px;border-radius:12px}
+ .mt-tag{display:none}
+ .mt-name{font-size:16px;line-height:20px}
+ .mt-panel{padding:16px;border-radius:24px}
+ .mt-text{padding:0 4px 8px}
+ .mt-head h3{font-size:28px;line-height:32px}
+ #methods .mt-panel .m-main{aspect-ratio:4/3}
+ #methods .mt-panel .m-desc{font-size:15px;line-height:24px}
+ .mt-ind{padding:16px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://[ДОМЕН]/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://[ДОМЕН]/", "logo": "https://[ДОМЕН]/img/logo.png", "image": "https://[ДОМЕН]/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://[ДОМЕН]/#senova"}, "hasOfferCatalog": {"@id": "https://[ДОМЕН]/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://[ДОМЕН]/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, сурдолог‑оториноларинголог", "medicalSpecialty": "Otolaryngologic", "image": "https://[ДОМЕН]/img/senova.jpg", "worksFor": {"@id": "https://[ДОМЕН]/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://[ДОМЕН]/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://[ДОМЕН]/#website", "url": "https://[ДОМЕН]/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://[ДОМЕН]/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1293,92 +1351,52 @@ img[src*="audiometr"]{object-position:58% 55%}
 <section class="section s-dark" id="methods">
   <div class="container">
     <div class="sec-head reveal"><h2 class="h2">Аппаратное лечение</h2></div>
-    <div class="m-list">
-<div class="m-item reveal">
-  <button class="m-head" type="button" aria-expanded="false" aria-controls="m-0">
-    <span class="m-num">01</span>
-    <span class="m-title"><span class="m-name">«Аудиотон»</span><span class="m-tag">Заболевания среднего уха и звуковоспринимающего аппарата</span></span>
-    <span class="m-toggle"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-  </button>
-  <div class="m-body" id="m-0" role="region" aria-label="«Аудиотон»">
-    <div class="m-inner"><div class="m-grid">
-      <div class="m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура на аппарате «Аудиотон»"><img src="img/ogolove.webp" alt="Процедура на аппарате «Аудиотон»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Аудиотон»"><img src="img/audioton.webp" alt="Аппарат «Аудиотон»" loading="lazy"></button></div></div>
-      <div class="m-text">
-        <div class="m-desc"><p>Комплекс Аудиотон предназначен для профилактики и лечения воспалительных заболеваний среднего уха и звуковоспринимающего аппарата человека. Он работает комплексно: <b>переменным магнитным полем</b> (1), низкоэнергетическим излучением <b>в красном спектре диапазона длин волн</b> (2) и <b>импульсным электрическим током на барабанную полость и нервно‑рецепторный аппарат улитки уха в сочетании с лекарственными препаратами</b> (3).</p></div>
-        <div class="m-ind"><span class="label">Показания</span><p>Нейросенсорная тугоухость, ушные шумы, острые и хронические средние отиты, наружные отиты, экссудативные отиты у детей (с 3 лет) и взрослых.</p></div>
-        <a class="link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div></div>
+    <div class="mt reveal"><div class="mt-tabs" role="tablist" aria-label="Аппараты"><button type="button" role="tab" class="mt-tab" id="mt-tab-0" aria-controls="mt-p-0" aria-selected="true" tabindex="0"><span class="mt-thumb"><img src="img/audioton.webp" alt="" loading="lazy"></span><span class="mt-tt"><span class="mt-num">01</span><span class="mt-name">«Аудиотон»</span><span class="mt-tag">Заболевания среднего уха и звуковоспринимающего аппарата</span></span></button><button type="button" role="tab" class="mt-tab" id="mt-tab-1" aria-controls="mt-p-1" aria-selected="false" tabindex="-1"><span class="mt-thumb"><img src="img/tonzillor-mm.webp" alt="" loading="lazy"></span><span class="mt-tt"><span class="mt-num">02</span><span class="mt-name">«Тонзиллор‑ММ»</span><span class="mt-tag">Низкочастотный ультразвук и вакуум</span></span></button><button type="button" role="tab" class="mt-tab" id="mt-tab-2" aria-controls="mt-p-2" aria-selected="false" tabindex="-1"><span class="mt-thumb"><img src="img/last-lor-komplekt.webp" alt="" loading="lazy"></span><span class="mt-tt"><span class="mt-num">03</span><span class="mt-name">«Ласт‑ЛОР»</span><span class="mt-tag">Низкоинтенсивная лазерная терапия</span></span></button><button type="button" role="tab" class="mt-tab" id="mt-tab-3" aria-controls="mt-p-3" aria-selected="false" tabindex="-1"><span class="mt-thumb"><img src="img/pari-sinus.webp" alt="" loading="lazy"></span><span class="mt-tt"><span class="mt-num">04</span><span class="mt-name">«Пари Синус»</span><span class="mt-tag">Компрессорный ингалятор‑небулайзер</span></span></button><button type="button" role="tab" class="mt-tab" id="mt-tab-4" aria-controls="mt-p-4" aria-selected="false" tabindex="-1"><span class="mt-thumb"><img src="img/apparat-s-flakonami.webp" alt="" loading="lazy"></span><span class="mt-tt"><span class="mt-num">05</span><span class="mt-name">«Озотрон»</span><span class="mt-tag">Озонированные водные и масляные растворы</span></span></button></div><div class="mt-panels">
+<div class="mt-panel" role="tabpanel" id="mt-p-0" aria-labelledby="mt-tab-0">
+  <div class="mt-photos m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура на аппарате «Аудиотон»"><img src="img/ogolove.webp" alt="Процедура на аппарате «Аудиотон»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Аудиотон»"><img src="img/audioton.webp" alt="Аппарат «Аудиотон»" loading="lazy"></button></div></div>
+  <div class="mt-text">
+    <div class="mt-head"><span class="mt-num">01 / 05</span><h3>«Аудиотон»</h3><p class="mt-sub">Заболевания среднего уха и звуковоспринимающего аппарата</p></div>
+    <div class="m-desc"><p>Комплекс Аудиотон предназначен для профилактики и лечения воспалительных заболеваний среднего уха и звуковоспринимающего аппарата человека. Он работает комплексно: <b>переменным магнитным полем</b> (1), низкоэнергетическим излучением <b>в красном спектре диапазона длин волн</b> (2) и <b>импульсным электрическим током на барабанную полость и нервно‑рецепторный аппарат улитки уха в сочетании с лекарственными препаратами</b> (3).</p></div>
+    <div class="mt-ind"><span class="mt-label">Показания</span><p>Нейросенсорная тугоухость, ушные шумы, острые и хронические средние отиты, наружные отиты, экссудативные отиты у детей (с 3 лет) и взрослых.</p></div>
+    <a class="mt-link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div>
-<div class="m-item reveal">
-  <button class="m-head" type="button" aria-expanded="false" aria-controls="m-1">
-    <span class="m-num">02</span>
-    <span class="m-title"><span class="m-name">«Тонзиллор‑ММ»</span><span class="m-tag">Низкочастотный ультразвук и вакуум</span></span>
-    <span class="m-toggle"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-  </button>
-  <div class="m-body" id="m-1" role="region" aria-label="«Тонзиллор‑ММ»">
-    <div class="m-inner"><div class="m-grid">
-      <div class="m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура у ребёнка"><img src="img/procedura-rebenok.webp" alt="Процедура у ребёнка" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Процедура у взрослого пациента"><img src="img/procedura-vzroslyi.webp" alt="Процедура у взрослого пациента" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Тонзиллор‑ММ»"><img src="img/tonzillor-mm.webp" alt="Аппарат «Тонзиллор‑ММ»" loading="lazy"></button></div></div>
-      <div class="m-text">
-        <div class="m-desc"><p>Предназначен для консервативного лечения заболеваний ЛОР‑органов. Аппарат воздействует на поражённые ткани энергией низкочастотных ультразвуковых колебаний и вакуумом, как через жидкие лекарственные препараты, так и контактно. Применение аппарата «Тонзиллор‑ММ» в 1,5–2 раза увеличивает эффективность консервативного лечения большинства хронических заболеваний ЛОР‑органов по сравнению с традиционными методами.</p><p>Аппарат зарубежных аналогов не имеет. Разработка защищена авторскими свидетельствами СССР и патентами РФ.</p></div>
-        <div class="m-ind"><span class="label">Показания</span><p>Хронический тонзиллит, фарингит, аденоидит, ринит, отит; операции на носовой перегородке, ЛОР‑операции на среднем ухе и околоносовых пазухах.</p></div>
-        <a class="link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div></div>
+<div class="mt-panel" role="tabpanel" id="mt-p-1" aria-labelledby="mt-tab-1" hidden>
+  <div class="mt-photos m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура у ребёнка"><img src="img/procedura-rebenok.webp" alt="Процедура у ребёнка" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Процедура у взрослого пациента"><img src="img/procedura-vzroslyi.webp" alt="Процедура у взрослого пациента" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Тонзиллор‑ММ»"><img src="img/tonzillor-mm.webp" alt="Аппарат «Тонзиллор‑ММ»" loading="lazy"></button></div></div>
+  <div class="mt-text">
+    <div class="mt-head"><span class="mt-num">02 / 05</span><h3>«Тонзиллор‑ММ»</h3><p class="mt-sub">Низкочастотный ультразвук и вакуум</p></div>
+    <div class="m-desc"><p>Предназначен для консервативного лечения заболеваний ЛОР‑органов. Аппарат воздействует на поражённые ткани энергией низкочастотных ультразвуковых колебаний и вакуумом, как через жидкие лекарственные препараты, так и контактно. Применение аппарата «Тонзиллор‑ММ» в 1,5–2 раза увеличивает эффективность консервативного лечения большинства хронических заболеваний ЛОР‑органов по сравнению с традиционными методами.</p><p>Аппарат зарубежных аналогов не имеет. Разработка защищена авторскими свидетельствами СССР и патентами РФ.</p></div>
+    <div class="mt-ind"><span class="mt-label">Показания</span><p>Хронический тонзиллит, фарингит, аденоидит, ринит, отит; операции на носовой перегородке, ЛОР‑операции на среднем ухе и околоносовых пазухах.</p></div>
+    <a class="mt-link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div>
-<div class="m-item reveal">
-  <button class="m-head" type="button" aria-expanded="false" aria-controls="m-2">
-    <span class="m-num">03</span>
-    <span class="m-title"><span class="m-name">«Ласт‑ЛОР»</span><span class="m-tag">Низкоинтенсивная лазерная терапия</span></span>
-    <span class="m-toggle"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-  </button>
-  <div class="m-body" id="m-2" role="region" aria-label="«Ласт‑ЛОР»">
-    <div class="m-inner"><div class="m-grid">
-      <div class="m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура на аппарате «Ласт‑ЛОР»"><img src="img/last-lor-v-kabinete.webp" alt="Процедура на аппарате «Ласт‑ЛОР»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Лазеротерапия: защитные очки"><img src="img/zashchitnye-ochki.webp" alt="Лазеротерапия: защитные очки" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Ласт‑ЛОР»"><img src="img/last-lor-komplekt.webp" alt="Аппарат «Ласт‑ЛОР»" loading="lazy"></button></div></div>
-      <div class="m-text">
-        <div class="m-desc"><p>Ласт‑ЛОР — специализированное устройство для низкоинтенсивной лазерной терапии в оториноларингологии. Оно предназначено для неинвазивного лечения воспалительных заболеваний горла, уха и носа. Аппарат использует два типа лазерного излучения:</p><ul><li>красное (К) — полупроводниковый лазер с длиной волны 0,65 мкм;</li><li>инфракрасное (ИК) — тоже полупроводниковый лазер, с длиной волны 0,85 мкм.</li></ul><p><b>Особенности воздействия:</b> излучение К‑лазера расфокусируется и формирует на поверхности тканей неоднородную структуру. Она считается биологически активной и усиливает терапевтический эффект.</p><p><b>Преимущества:</b> возможность точечного воздействия на труднодоступные зоны (голосовые связки, носоглотка, лакуны миндалин). Есть насадка для интралакунарного использования и мягкий световод для носоглотки.</p></div>
-        <div class="m-ind"><span class="label">Показания</span><p>Хронический тонзиллит, острые и хронические синуситы, аденоидиты, острые и хронические отиты, евстахииты, ларинготрахеиты.</p></div>
-        <a class="link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div></div>
+<div class="mt-panel" role="tabpanel" id="mt-p-2" aria-labelledby="mt-tab-2" hidden>
+  <div class="mt-photos m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Процедура на аппарате «Ласт‑ЛОР»"><img src="img/last-lor-v-kabinete.webp" alt="Процедура на аппарате «Ласт‑ЛОР»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Лазеротерапия: защитные очки"><img src="img/zashchitnye-ochki.webp" alt="Лазеротерапия: защитные очки" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Ласт‑ЛОР»"><img src="img/last-lor-komplekt.webp" alt="Аппарат «Ласт‑ЛОР»" loading="lazy"></button></div></div>
+  <div class="mt-text">
+    <div class="mt-head"><span class="mt-num">03 / 05</span><h3>«Ласт‑ЛОР»</h3><p class="mt-sub">Низкоинтенсивная лазерная терапия</p></div>
+    <div class="m-desc"><p>Ласт‑ЛОР — специализированное устройство для низкоинтенсивной лазерной терапии в оториноларингологии. Оно предназначено для неинвазивного лечения воспалительных заболеваний горла, уха и носа. Аппарат использует два типа лазерного излучения:</p><ul><li>красное (К) — полупроводниковый лазер с длиной волны 0,65 мкм;</li><li>инфракрасное (ИК) — тоже полупроводниковый лазер, с длиной волны 0,85 мкм.</li></ul><p><b>Особенности воздействия:</b> излучение К‑лазера расфокусируется и формирует на поверхности тканей неоднородную структуру. Она считается биологически активной и усиливает терапевтический эффект.</p><p><b>Преимущества:</b> возможность точечного воздействия на труднодоступные зоны (голосовые связки, носоглотка, лакуны миндалин). Есть насадка для интралакунарного использования и мягкий световод для носоглотки.</p></div>
+    <div class="mt-ind"><span class="mt-label">Показания</span><p>Хронический тонзиллит, острые и хронические синуситы, аденоидиты, острые и хронические отиты, евстахииты, ларинготрахеиты.</p></div>
+    <a class="mt-link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div>
-<div class="m-item reveal">
-  <button class="m-head" type="button" aria-expanded="false" aria-controls="m-3">
-    <span class="m-num">04</span>
-    <span class="m-title"><span class="m-name">«Пари Синус»</span><span class="m-tag">Компрессорный ингалятор‑небулайзер</span></span>
-    <span class="m-toggle"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-  </button>
-  <div class="m-body" id="m-3" role="region" aria-label="«Пари Синус»">
-    <div class="m-inner"><div class="m-grid">
-      <div class="m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Ингаляция на аппарате «Пари Синус»"><img src="img/pari-demonstration.webp" alt="Ингаляция на аппарате «Пари Синус»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Ингаляция у ребёнка"><img src="img/pari-rebenok.webp" alt="Ингаляция у ребёнка" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: «Пари Синус» в кабинете"><img src="img/pari-v-kabinete.webp" alt="«Пари Синус» в кабинете" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Пари Синус»"><img src="img/pari-sinus.webp" alt="Аппарат «Пари Синус»" loading="lazy"></button></div></div>
-      <div class="m-text">
-        <div class="m-desc"><p>«Пари Синус» — компрессорный ингалятор‑небулайзер немецкого производства, созданный специально для лечения заболеваний носа и придаточных пазух. Его ключевая особенность — пульсирующая подача лекарственного аэрозоля. Она позволяет веществу глубоко проникать в пазухи, даже если они частично заблокированы из‑за отёка или скопления слизи. Компрессор создаёт мелкодисперсный аэрозоль, который подаётся импульсами, синхронизированными с дыханием пациента. Так лекарство оседает непосредственно в полости придаточных пазух.</p><p class='m-sub'>Преимущества:</p><ul><li>глубокое проникновение: пульсирующая подача обеспечивает осаждение лекарства в труднодоступных пазухах;</li><li>препарат работает точечно, без системного влияния на организм, что особенно актуально при беременности и грудном вскармливании;</li><li>не требует проколов;</li><li>подходит для детей и взрослых;</li><li>может сократить сроки лечения и уменьшить необходимость в системных антибиотиках.</li></ul></div>
-        <div class="m-ind"><span class="label">Показания</span><p>Острые и хронические синуситы (гайморит, фронтит, этмоидит, сфеноидит), аллергические риниты с заложенностью носа. Метод особенно эффективен при гнойных формах синуситов: он позволяет доставить антибиотики, муколитики и противовоспалительные препараты непосредственно в очаг воспаления.</p></div>
-        <a class="link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div></div>
+<div class="mt-panel" role="tabpanel" id="mt-p-3" aria-labelledby="mt-tab-3" hidden>
+  <div class="mt-photos m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Ингаляция на аппарате «Пари Синус»"><img src="img/pari-demonstration.webp" alt="Ингаляция на аппарате «Пари Синус»" loading="lazy"></button><div class="m-thumbs"><button type="button" class="gitem m-th" aria-label="Открыть фото: Ингаляция у ребёнка"><img src="img/pari-rebenok.webp" alt="Ингаляция у ребёнка" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: «Пари Синус» в кабинете"><img src="img/pari-v-kabinete.webp" alt="«Пари Синус» в кабинете" loading="lazy"></button><button type="button" class="gitem m-th" aria-label="Открыть фото: Аппарат «Пари Синус»"><img src="img/pari-sinus.webp" alt="Аппарат «Пари Синус»" loading="lazy"></button></div></div>
+  <div class="mt-text">
+    <div class="mt-head"><span class="mt-num">04 / 05</span><h3>«Пари Синус»</h3><p class="mt-sub">Компрессорный ингалятор‑небулайзер</p></div>
+    <div class="m-desc"><p>«Пари Синус» — компрессорный ингалятор‑небулайзер немецкого производства, созданный специально для лечения заболеваний носа и придаточных пазух. Его ключевая особенность — пульсирующая подача лекарственного аэрозоля. Она позволяет веществу глубоко проникать в пазухи, даже если они частично заблокированы из‑за отёка или скопления слизи. Компрессор создаёт мелкодисперсный аэрозоль, который подаётся импульсами, синхронизированными с дыханием пациента. Так лекарство оседает непосредственно в полости придаточных пазух.</p><p class='m-sub'>Преимущества:</p><ul><li>глубокое проникновение: пульсирующая подача обеспечивает осаждение лекарства в труднодоступных пазухах;</li><li>препарат работает точечно, без системного влияния на организм, что особенно актуально при беременности и грудном вскармливании;</li><li>не требует проколов;</li><li>подходит для детей и взрослых;</li><li>может сократить сроки лечения и уменьшить необходимость в системных антибиотиках.</li></ul></div>
+    <div class="mt-ind"><span class="mt-label">Показания</span><p>Острые и хронические синуситы (гайморит, фронтит, этмоидит, сфеноидит), аллергические риниты с заложенностью носа. Метод особенно эффективен при гнойных формах синуситов: он позволяет доставить антибиотики, муколитики и противовоспалительные препараты непосредственно в очаг воспаления.</p></div>
+    <a class="mt-link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
 </div>
-<div class="m-item reveal">
-  <button class="m-head" type="button" aria-expanded="false" aria-controls="m-4">
-    <span class="m-num">05</span>
-    <span class="m-title"><span class="m-name">«Озотрон»</span><span class="m-tag">Озонированные водные и масляные растворы</span></span>
-    <span class="m-toggle"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span>
-  </button>
-  <div class="m-body" id="m-4" role="region" aria-label="«Озотрон»">
-    <div class="m-inner"><div class="m-grid">
-      <div class="m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Аппарат «Озотрон» с флаконами растворов"><img src="img/apparat-s-flakonami.webp" alt="Аппарат «Озотрон» с флаконами растворов" loading="lazy"></button></div>
-      <div class="m-text">
-        <div class="m-desc"><p>Озотрон предназначен для производства озоносодержащей смеси. Применяется в клинической медицине, где используются свойства озона: антибактериальный, противовирусный, антигрибковый, противовоспалительный и детоксикационный эффекты. Генерирует озоно‑кислородные смеси и используется для получения озон/NO‑содержащих лекарственных веществ как в газообразном, так и в жидком состоянии (<b>озонированные водные и масляные растворы</b>).</p></div>
-        <div class="m-ind"><span class="label">Показания</span><p><b>Водные растворы</b> (озонированные) применяются для внутреннего употребления, промывания пазух носа, санации нёбных миндалин и носоглотки.<br><b>Масляные растворы</b> (озонированные) применяются в виде масляных капель для профилактики и лечения вирусных, бактериальных и грибковых инфекций у взрослых и детей с рождения. Хранятся в холодильнике 1 месяц.</p></div>
-        <a class="link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
-      </div>
-    </div></div>
+<div class="mt-panel" role="tabpanel" id="mt-p-4" aria-labelledby="mt-tab-4" hidden>
+  <div class="mt-photos m-photos"><button type="button" class="gitem m-main" aria-label="Открыть фото: Аппарат «Озотрон» с флаконами растворов"><img src="img/apparat-s-flakonami.webp" alt="Аппарат «Озотрон» с флаконами растворов" loading="lazy"></button></div>
+  <div class="mt-text">
+    <div class="mt-head"><span class="mt-num">05 / 05</span><h3>«Озотрон»</h3><p class="mt-sub">Озонированные водные и масляные растворы</p></div>
+    <div class="m-desc"><p>Озотрон предназначен для производства озоносодержащей смеси. Применяется в клинической медицине, где используются свойства озона: антибактериальный, противовирусный, антигрибковый, противовоспалительный и детоксикационный эффекты. Генерирует озоно‑кислородные смеси и используется для получения озон/NO‑содержащих лекарственных веществ как в газообразном, так и в жидком состоянии (<b>озонированные водные и масляные растворы</b>).</p></div>
+    <div class="mt-ind"><span class="mt-label">Показания</span><p><b>Водные растворы</b> (озонированные) применяются для внутреннего употребления, промывания пазух носа, санации нёбных миндалин и носоглотки.<br><b>Масляные растворы</b> (озонированные) применяются в виде масляных капель для профилактики и лечения вирусных, бактериальных и грибковых инфекций у взрослых и детей с рождения. Хранятся в холодильнике 1 месяц.</p></div>
+    <a class="mt-link" href="#prices" data-goto="app" data-open="dlg-prices">Все процедуры и цены <svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
   </div>
-</div></div>
+</div></div></div>
   </div>
 </section>
 
@@ -1704,7 +1722,10 @@ img[src*="audiometr"]{object-position:58% 55%}
       setAcc(b, open);
     });
   });
-  var first = document.querySelector('.m-head'); if (first) first.click();
+  // methods tabs
+  var mtabs=[].slice.call(document.querySelectorAll('.mt-tab'));
+  function mtSel(t,focus){ mtabs.forEach(function(x){ var on=x===t; x.setAttribute('aria-selected',on?'true':'false'); x.tabIndex=on?0:-1; var p=document.getElementById(x.getAttribute('aria-controls')); if(p){ if(on){p.hidden=false; p.classList.remove('mt-in'); void p.offsetWidth; p.classList.add('mt-in');} else p.hidden=true; } }); if(focus) t.focus(); if(window.innerWidth<900) t.scrollIntoView({block:'nearest',inline:'center',behavior:'smooth'}); }
+  mtabs.forEach(function(t,i){ t.addEventListener('click',function(){mtSel(t)}); t.addEventListener('keydown',function(ev){ var k=ev.key, n=null; if(k==='ArrowDown'||k==='ArrowRight') n=mtabs[(i+1)%mtabs.length]; if(k==='ArrowUp'||k==='ArrowLeft') n=mtabs[(i-1+mtabs.length)%mtabs.length]; if(n){ev.preventDefault(); mtSel(n,true);} }); });
 
   // price tabs + search
   var tabs = [].slice.call(document.querySelectorAll('.seg'));
