@@ -1265,6 +1265,16 @@ img[src*="audiometr"]{object-position:58% 55%}
 .bk-free{margin:0;padding-top:20px;border-top:1px solid #ECE7DE;font-size:13px;line-height:20px;color:#7A848C}
 @media (max-width:1000px){.bk{grid-template-columns:1fr}.bk-photo{aspect-ratio:16/10}.bk-body{padding:32px}}
 @media (max-width:600px){.bk{border-radius:24px}.bk-body{padding:24px 16px;gap:20px}.bk-links{grid-template-columns:1fr}.bk-photo{aspect-ratio:4/3}.bk-lead{font-size:16px;line-height:24px}}
+/* v30: cookie и карта по согласию */
+.ck-btns{display:flex;flex-wrap:wrap;gap:8px}
+.map{position:relative}
+.map-consent{position:absolute;inset:0;z-index:1;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:8px;border:0;border-radius:inherit;background:#ECE7DE;color:#16212A;cursor:pointer;font:inherit;transition:background .3s cubic-bezier(.22,1,.36,1)}
+.map-consent:hover{background:#E4DDD1}
+.map-consent b{font-size:16px;line-height:24px}
+.map-consent small{font-size:13px;line-height:18px;color:#6B7680}
+.map-consent .ico{color:#1F5C59}
+.map-consent[hidden]{display:none}
+.map .map-btn{z-index:2}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://[ДОМЕН]/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://[ДОМЕН]/", "logo": "https://[ДОМЕН]/img/logo.png", "image": "https://[ДОМЕН]/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://[ДОМЕН]/#senova"}, "hasOfferCatalog": {"@id": "https://[ДОМЕН]/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://[ДОМЕН]/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, сурдолог‑оториноларинголог", "medicalSpecialty": "Otolaryngologic", "image": "https://[ДОМЕН]/img/senova.jpg", "worksFor": {"@id": "https://[ДОМЕН]/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://[ДОМЕН]/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://[ДОМЕН]/#website", "url": "https://[ДОМЕН]/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://[ДОМЕН]/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1588,7 +1598,7 @@ img[src*="audiometr"]{object-position:58% 55%}
       <a class="btn btn-red" href="tel:+79082159211"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg> Позвонить</a>
     </div>
     <div class="map reveal">
-      <iframe src="https://yandex.ru/map-widget/v1/?text=%D0%90%D1%87%D0%B8%D0%BD%D1%81%D0%BA%2C%201-%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%2030%D0%90&amp;z=17" title="Карта: Ачинск, 1‑й микрорайон, 30А, ТЦ «Сапфир»" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
+      <button type="button" class="map-consent" id="map-load"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 4-6 2.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg><b>Показать карту</b><small>Карта загружается с сервиса «Яндекс Карты»</small></button><iframe data-src="https://yandex.ru/map-widget/v1/?text=%D0%90%D1%87%D0%B8%D0%BD%D1%81%D0%BA%2C%201-%D0%B9%20%D0%BC%D0%B8%D0%BA%D1%80%D0%BE%D1%80%D0%B0%D0%B9%D0%BE%D0%BD%2C%2030%D0%90&amp;z=17" title="Карта: Ачинск, 1‑й микрорайон, 30А, ТЦ «Сапфир»" loading="lazy" allowfullscreen referrerpolicy="no-referrer-when-downgrade"></iframe>
       <a class="map-btn" href="https://yandex.ru/maps/11302/achinsk/house/1_y_mikrorayon_30a/bUkYcg9mSkIEQFtsfX53c3liZg==/" target="_blank" rel="noopener"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m9 4-6 2.5v13.5l6-2.5 6 2.5 6-2.5V4l-6 2.5z"/><path d="M9 4v13.5M15 6.5V20"/></svg> Открыть в Яндекс Картах</a>
     </div>
   </div>
@@ -1601,7 +1611,7 @@ img[src*="audiometr"]{object-position:58% 55%}
       <div class="f-brand"><img src="img/logo.webp" alt="Центр ЛОР Ирины Сеновой" width="600" height="270" loading="lazy"><p>Мы желаем вам здоровья<br>и для этого работаем</p></div>
       <div><h4>Навигация</h4><ul><li><a href="#directions">Направления</a></li><li><a href="#methods">Лечение</a></li><li><a href="#team">Врач</a></li><li><a href="#prices">Цены</a></li><li><a href="#faq">Вопросы</a></li><li><a href="#info">Пациентам</a></li><li><a href="#contacts">Контакты</a></li></ul></div>
       <div><h4>Организация</h4><ul class="f-plain"><li>ООО «Фарм сервис»</li><li>ИНН 2443045036</li><li>ОГРН 1142443011974</li><li>Лицензия № [НОМЕР] от [ДАТА]</li></ul></div>
-      <div><h4>Документы</h4><ul><li><a href="#info" data-open="dlg-org">Сведения об организации</a></li><li><a href="#" data-todo="Политика ПДн">Политика обработки персональных данных</a></li><li><a href="#" data-todo="Cookie">Использование файлов cookie</a></li></ul></div>
+      <div><h4>Документы</h4><ul><li><a href="#info" data-open="dlg-org">Сведения об организации</a></li><li><a href="privacy.html">Политика обработки персональных данных</a></li><li><a href="cookies.html">Политика использования файлов cookie</a></li></ul></div>
     </div>
     <div class="f-bottom"><span>© 2026 Центр ЛОР Ирины Сеновой, Ачинск</span><span class="f-legal">Имеются противопоказания. Необходима консультация специалиста</span><a href="#top">Наверх ↑</a></div>
   </div>
@@ -1620,8 +1630,8 @@ img[src*="audiometr"]{object-position:58% 55%}
   <a class="btn btn-red cb-btn" href="tel:+79082159211">Позвонить</a>
 </div>
 <div class="cookie" id="cookie" role="region" aria-label="Уведомление о cookie" hidden>
-  <p>Сайт использует файлы cookie. Продолжая пользоваться сайтом, вы соглашаетесь с <a href="#" data-todo="Политика ПДн">политикой обработки персональных данных</a>.</p>
-  <button class="btn btn-ghost btn-sm" type="button" id="cookie-ok">Понятно</button>
+  <p>Мы используем необходимые файлы cookie для работы сайта. Карта Яндекса может сохранять свои cookie — она загрузится, если вы согласитесь. Подробнее в <a href="cookies.html">политике cookie</a> и <a href="privacy.html">политике обработки персональных данных</a>.</p>
+  <div class="ck-btns"><button class="btn btn-red btn-sm" type="button" id="cookie-ok">Принять</button><button class="btn btn-ghost btn-sm" type="button" id="cookie-min">Только необходимые</button></div>
 </div>
 
 <script>(function(){
@@ -1840,10 +1850,17 @@ img[src*="audiometr"]{object-position:58% 55%}
   lb.addEventListener('keydown', function(e){ if (e.key==='ArrowRight') show(cur+1); if (e.key==='ArrowLeft') show(cur-1); });
   lb.addEventListener('close', function(){ if (items[cur]) items[cur].focus(); });
 
-  // cookie
-  var ck = document.getElementById('cookie'), key = 'lor_cookie_ok';
-  try { if (!localStorage.getItem(key)) setTimeout(function(){ ck.hidden = false; }, document.getElementById('intro') ? 4200 : 1200); } catch(e) { ck.hidden = false; }
-  document.getElementById('cookie-ok').addEventListener('click', function(){ ck.hidden = true; try { localStorage.setItem(key,'1'); } catch(e){} });
+  // cookie consent + map
+  var ck = document.getElementById('cookie'), key = 'lor_cookie_ok', mb = document.getElementById('map-load');
+  function loadMap(){ var f=document.querySelector('.map iframe[data-src]'); if(f){ f.src=f.getAttribute('data-src'); f.removeAttribute('data-src'); } if(mb) mb.hidden=true; }
+  function choice(){ try { return localStorage.getItem(key); } catch(e){ return null; } }
+  function save(v){ try { localStorage.setItem(key,v); } catch(e){} ck.hidden = true; if (v==='all') loadMap(); }
+  var c = choice();
+  if (c==='all' || c==='1') loadMap();
+  if (!c) setTimeout(function(){ ck.hidden = false; }, document.getElementById('intro') ? 4200 : 1200);
+  document.getElementById('cookie-ok').addEventListener('click', function(){ save('all'); });
+  document.getElementById('cookie-min').addEventListener('click', function(){ save('necessary'); });
+  if (mb) mb.addEventListener('click', loadMap);
 })();
 </script>
 </body>
