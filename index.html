@@ -1242,6 +1242,29 @@ img[src*="audiometr"]{object-position:58% 55%}
  #methods .mt-panel .m-desc{font-size:15px;line-height:24px}
  .mt-ind{padding:16px}
 }
+/* v29: блок записи — светлая карточка */
+.bk{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:0;background:#fff;border-radius:32px;overflow:hidden;box-shadow:0 1px 0 rgba(22,33,42,.04),0 32px 64px -40px rgba(22,33,42,.25)}
+.bk-photo{margin:0;min-height:100%;background:#EDE7DC}
+.bk-photo img{width:100%;height:100%;object-fit:cover;object-position:62% 45%;display:block}
+.bk-body{padding:48px;display:flex;flex-direction:column;gap:24px}
+.bk-body .h2{margin:0}
+.bk-lead{margin:-8px 0 0;font-size:18px;line-height:28px;color:#5B6670}
+.bk-links{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+.bk-row{display:flex;align-items:center;gap:16px;padding:16px;border-radius:20px;background:#F5F3EE;color:#16212A;text-decoration:none;transition:background .3s cubic-bezier(.22,1,.36,1),transform .3s cubic-bezier(.22,1,.36,1)}
+.bk-row:hover{background:#ECE7DE}
+.bk-row:active{transform:scale(.98)}
+.bk-row:focus-visible{outline:2px solid #1F5C59;outline-offset:2px}
+.bk-row:last-child{grid-column:1/-1}
+.bk-ico{flex:none;width:44px;height:44px;border-radius:14px;display:grid;place-items:center;background:#fff;color:#1F5C59}
+.bk-row small{display:block;font-size:13px;line-height:18px;color:#6B7680}
+.bk-row b{display:block;font-family:var(--serif);font-weight:600;font-size:20px;line-height:28px;letter-spacing:-0.01em;overflow-wrap:anywhere}
+.bk-main{background:#1F5C59;color:#fff}
+.bk-main:hover{background:#235E5A}
+.bk-main small{color:rgba(255,255,255,.72)}
+.bk-main .bk-ico{background:rgba(255,255,255,.14);color:#fff}
+.bk-free{margin:0;padding-top:20px;border-top:1px solid #ECE7DE;font-size:13px;line-height:20px;color:#7A848C}
+@media (max-width:1000px){.bk{grid-template-columns:1fr}.bk-photo{aspect-ratio:16/10}.bk-body{padding:32px}}
+@media (max-width:600px){.bk{border-radius:24px}.bk-body{padding:24px 16px;gap:20px}.bk-links{grid-template-columns:1fr}.bk-photo{aspect-ratio:4/3}.bk-lead{font-size:16px;line-height:24px}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://[ДОМЕН]/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://[ДОМЕН]/", "logo": "https://[ДОМЕН]/img/logo.png", "image": "https://[ДОМЕН]/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://[ДОМЕН]/#senova"}, "hasOfferCatalog": {"@id": "https://[ДОМЕН]/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://[ДОМЕН]/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, сурдолог‑оториноларинголог", "medicalSpecialty": "Otolaryngologic", "image": "https://[ДОМЕН]/img/senova.jpg", "worksFor": {"@id": "https://[ДОМЕН]/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://[ДОМЕН]/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://[ДОМЕН]/#website", "url": "https://[ДОМЕН]/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://[ДОМЕН]/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1472,20 +1495,20 @@ img[src*="audiometr"]{object-position:58% 55%}
 </section>
 
 <!-- BOOKING -->
-<section class="section s-dark" id="booking">
-  <div class="container book-grid">
-    <div class="book-copy reveal">
-      
-      <h2 class="h2">Запишитесь на приём</h2>
-      <p class="lead">Позвоните нам или напишите на почту.</p>
-      <figure class="book-photo"><img src="img/osmotr-nosa-rebenok.webp" alt="Осмотр носа у ребёнка в Центре ЛОР" width="1199" height="1312" loading="lazy"></figure>
-      <p class="free">Медицинская помощь в центре оказывается на платной основе. Вы вправе получить бесплатную медицинскую помощь в рамках Программы государственных гарантий и территориальной программы Красноярского края в организациях, участвующих в её реализации. Отказ от платных услуг не уменьшает объём бесплатной помощи.</p>
-    </div>
-    <div class="contact-box reveal">
-      <a class="cbx-row" href="tel:+79082159211"><span class="cbx-ico"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span><span><small>Мобильный</small><b>+7 908 215‑92‑11</b></span></a>
-      <a class="cbx-row" href="tel:+73915159211"><span class="cbx-ico"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span><span><small>Городской</small><b>8 (39151) 5‑92‑11</b></span></a>
-      <a class="cbx-row" href="mailto:farmservis69@mail.ru"><span class="cbx-ico"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Электронная почта</small><b>farmservis69@mail.ru</b></span></a>
-      <p class="cbx-note">Приём по предварительной записи.</p>
+<section class="section" id="booking">
+  <div class="container">
+    <div class="bk reveal">
+      <figure class="bk-photo"><img src="img/osmotr-nosa-rebenok.webp" alt="Осмотр носа у ребёнка в Центре ЛОР" width="1199" height="1312" loading="lazy"></figure>
+      <div class="bk-body">
+        <h2 class="h2">Запишитесь на приём</h2>
+        <p class="bk-lead">Приём по предварительной записи. Позвоните нам или напишите на почту.</p>
+        <div class="bk-links">
+          <a class="bk-row bk-main" href="tel:+79082159211"><span class="bk-ico"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span><span><small>Мобильный</small><b>+7 908 215‑92‑11</b></span></a>
+          <a class="bk-row" href="tel:+73915159211"><span class="bk-ico"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></span><span><small>Городской</small><b>8 (39151) 5‑92‑11</b></span></a>
+          <a class="bk-row" href="mailto:farmservis69@mail.ru"><span class="bk-ico"><svg class="ico " width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg></span><span><small>Электронная почта</small><b>farmservis69@mail.ru</b></span></a>
+        </div>
+        <p class="bk-free">Медицинская помощь в центре оказывается на платной основе. Вы вправе получить бесплатную медицинскую помощь в рамках Программы государственных гарантий и территориальной программы Красноярского края в организациях, участвующих в её реализации. Отказ от платных услуг не уменьшает объём бесплатной помощи.</p>
+      </div>
     </div>
   </div>
 </section>
