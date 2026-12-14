@@ -1374,6 +1374,78 @@ html[data-th] .holiday{border:3px solid var(--a-fg)!important}
 @media (max-width:720px){.a11y-panel{position:static}}
 html.a11y .cookie,html.a11y .holiday{font-size:18px;line-height:26px}
 html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
+/* v35: мобильная версия — проработка блоков */
+.nowrap{white-space:nowrap}
+.nav-call{display:none}
+@media (max-width:900px){
+ .nav-call{display:inline-grid;place-items:center;width:40px;height:40px;border-radius:999px;background:#1F5C59;color:#fff;flex:none}
+ .nav-call:active{transform:scale(.96)}
+ .nav{gap:8px}
+}
+@media (max-width:720px){
+ /* hero */
+ .hero{padding-bottom:24px}
+ .hero .sub{font-size:16px;line-height:24px;margin-bottom:20px}
+ .hero-cta{gap:12px}
+ .hero-cta .btn-lg{width:100%;justify-content:center}
+ .hero-doc{margin-top:20px}
+ .tiles{gap:8px;margin-top:20px}
+ .b-tile{padding:12px;border-radius:18px;min-height:0}
+ .b-tile .b-big{font-size:28px;line-height:32px}
+ .b-tile .b-cap{font-size:12px;line-height:16px}
+ .b-tile .lico{width:24px;height:24px}
+ .hero-media{aspect-ratio:4/3!important;height:auto!important;max-height:none;margin-top:24px;border-radius:24px;overflow:hidden}
+ .hero-media img{width:100%;height:100%;object-fit:cover;object-position:60% 30%}
+ /* section rhythm */
+ .section{padding-top:56px;padding-bottom:56px}
+ .h2{font-size:30px;line-height:36px}
+ .lead{font-size:16px;line-height:24px}
+ .sec-head{margin-bottom:24px!important}
+ /* directions */
+ .dir{padding:12px 12px 20px;border-radius:24px}
+ .dir-img{aspect-ratio:16/10!important;height:auto!important;border-radius:16px;margin:0 0 16px!important}
+ .dir-img img{height:100%}
+ .dir>div{padding:0 8px}
+ .dir-top{display:none!important}
+ .dir h3{font-size:22px!important;line-height:28px!important;margin:0 0 12px!important}
+ .dlist{gap:6px!important}
+ .dlist li{font-size:15px;line-height:22px}
+ .dir-wide-in>.dir-pair{grid-template-columns:1fr 1fr;gap:8px;margin-bottom:16px}
+ .dir-pair .dir-img{aspect-ratio:3/4!important;margin:0!important}
+ .dir-wide-in{gap:0!important}
+ /* methods */
+ .mt-tabs{-webkit-mask-image:linear-gradient(90deg,#000 85%,transparent);mask-image:linear-gradient(90deg,#000 85%,transparent);padding-right:48px}
+ .mt-head h3{font-size:26px;line-height:32px}
+ .mt-link{width:100%;justify-content:center}
+ /* team */
+ .doc-card{padding:12px!important}
+ .doc-info{padding:12px 8px 8px!important}
+ .edu-actions{flex-direction:column;align-items:stretch}
+ .edu-actions .edu-more{width:100%;justify-content:center}
+ /* steps */
+ .step{padding:20px;gap:8px;display:grid;grid-template-columns:40px 1fr;column-gap:12px;align-items:center}
+ .step-n{width:40px;height:40px;font-size:18px;line-height:24px;border-radius:12px}
+ .step h3{margin:0;font-size:18px;line-height:24px}
+ .step p{grid-column:1/-1;margin:0}
+ /* prices */
+ .price-photos{margin-top:24px}
+ .price-key li span{font-size:15px;line-height:22px}
+ /* faq */
+ .faq summary,.faq-q{font-size:16px;line-height:24px}
+ /* contacts */
+ .map{min-height:300px!important}
+ .c-row{gap:12px}
+ /* info tiles */
+ .info-tile{padding:16px}
+ /* footer */
+ .f-grid{gap:28px}
+ .f-bottom{gap:12px}
+}
+@media (max-width:360px){.tiles{grid-template-columns:1fr 1fr 1fr}.b-tile .b-big{font-size:24px;line-height:28px}.b-tile .b-cap{font-size:11px;line-height:14px}}
+.dir-pair>.dir-img{grid-column:auto!important;width:auto!important;max-width:none!important}
+.dir-pair>.dir-img{min-height:0!important;max-height:none!important;overflow:hidden}.dir-pair>.dir-img img{min-height:0!important;width:100%!important;height:100%!important;object-fit:cover}
+@media (max-width:720px){.dir-wide{padding:12px 12px 20px!important}.dir-wide-in>div:not(.dir-pair){padding:0 8px}}
+@media (max-width:720px){.timeline li{display:flex!important;flex-direction:column;gap:2px;grid-template-columns:none!important}.timeline .yr{width:auto!important;min-width:0!important}}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://lor-centre.ru/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://lor-centre.ru/", "logo": "https://lor-centre.ru/img/logo.png", "image": "https://lor-centre.ru/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://lor-centre.ru/#senova"}, "hasOfferCatalog": {"@id": "https://lor-centre.ru/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://lor-centre.ru/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, оториноларинголог‑сурдолог", "medicalSpecialty": "Otolaryngologic", "image": "https://lor-centre.ru/img/senova.jpg", "worksFor": {"@id": "https://lor-centre.ru/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://lor-centre.ru/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://lor-centre.ru/#website", "url": "https://lor-centre.ru/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://lor-centre.ru/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1420,6 +1492,7 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
     <a class="brand" href="#top" aria-label="Центр ЛОР Ирины Сеновой, наверх"><img src="img/logo.webp" alt="Центр ЛОР Ирины Сеновой" width="600" height="270"></a>
     <ul class="nav-links"><li><a href="#directions">Направления</a></li><li><a href="#methods">Лечение</a></li><li><a href="#team">Врач</a></li><li><a href="#prices">Цены</a></li><li><a href="#faq">Вопросы</a></li><li><a href="#info">Пациентам</a></li><li><a href="#contacts">Контакты</a></li></ul>
     <button type="button" class="a11y-btn" data-a11y-toggle aria-label="Версия для слабовидящих" title="Версия для слабовидящих"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12z"/><circle cx="12" cy="12" r="3"/></svg></button>
+    <a class="nav-call" href="tel:+79082159211" aria-label="Позвонить +7 908 215‑92‑11"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg></a>
     <a class="nav-phone" href="tel:+79082159211"><svg class="ico " width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6.6 3.5h2.8l1.4 4.2-2 1.4a12 12 0 0 0 6.1 6.1l1.4-2 4.2 1.4v2.8a2 2 0 0 1-2.2 2A17.5 17.5 0 0 1 4.6 5.7a2 2 0 0 1 2-2.2z"/></svg><span>+7 908 215‑92‑11</span></a>
     <a class="btn btn-red btn-sm" href="tel:+79082159211">Позвонить</a>
     <span class="nav-progress" aria-hidden="true"></span>
@@ -1611,7 +1684,7 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
   <div class="container">
     <div class="sec-head reveal"><h2 class="h2" id="how-h">Как попасть на приём</h2></div>
     <ol class="steps">
-      <li class="step reveal"><span class="step-n t-navy">1</span><h3>Запишитесь заранее</h3><p>Приём по предварительной записи: +7 908 215‑92‑11, 8 (39151) 5‑92‑11.</p></li>
+      <li class="step reveal"><span class="step-n t-navy">1</span><h3>Запишитесь заранее</h3><p>Приём по предварительной записи: <a class="nowrap" href="tel:+79082159211">+7&nbsp;908&nbsp;215‑92‑11</a>, <a class="nowrap" href="tel:+73915159211">8&nbsp;(39151)&nbsp;5‑92‑11</a>.</p></li>
       <li class="step reveal"><span class="step-n t-yellow">2</span><h3>Возьмите документы</h3><p>Паспорт, для ребёнка свидетельство о рождении. Если есть, аудиограмму и выписки.</p></li>
       <li class="step reveal"><span class="step-n t-green">3</span><h3>Приходите на приём</h3><p>1‑й микрорайон, зд. 30А, маг. «Сапфир», 2‑й этаж.</p></li>
     </ol>
@@ -1621,7 +1694,7 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
 <!-- FAQ -->
 <section class="section pt0" id="faq">
   <div class="container faq-grid">
-    <div class="sec-head reveal"><h2 class="h2">Частые вопросы</h2><p class="lead">Не нашли ответ? Позвоните: <a href="tel:+79082159211">+7 908 215‑92‑11</a></p></div>
+    <div class="sec-head reveal"><h2 class="h2">Частые вопросы</h2><p class="lead">Не нашли ответ? Позвоните: <a class="nowrap" href="tel:+79082159211">+7&nbsp;908&nbsp;215‑92‑11</a></p></div>
     <div class="faq reveal"><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-0"><span>Нужно ли записываться заранее?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-0" role="region"><div class="faq-inner"><p>Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-1"><span>С какого возраста принимаете детей?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-1" role="region"><div class="faq-inner"><p>Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-2"><span>Сколько стоит первичный приём?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-2" role="region"><div class="faq-inner"><p>Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-3"><span>Входят ли лекарства в стоимость?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-3" role="region"><div class="faq-inner"><p>Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-4"><span>У меня есть своя аудиограмма. Это учитывается?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-4" role="region"><div class="faq-inner"><p>Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-5"><span>Делаете ли осмотр перед плановой операцией?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-5" role="region"><div class="faq-inner"><p>Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽.</p></div></div></div><div class="faq-item"><button type="button" class="faq-q" aria-expanded="false" aria-controls="faq-6"><span>Можно ли лечиться по полису ОМС?</span><span class="m-toggle"><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg></span></button><div class="faq-a" id="faq-6" role="region"><div class="faq-inner"><p>Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют.</p></div></div></div></div>
   </div>
 </section>
@@ -1651,7 +1724,7 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
     <div class="info-tiles reveal">
       <button type="button" class="info-tile" data-open="dlg-org"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3 4.5 6v6c0 4.5 3.2 7.8 7.5 9 4.3-1.2 7.5-4.5 7.5-9V6z"/><path d="m9 12 2.2 2.2L15.5 10"/></svg><span><b>Организация</b><small>Реквизиты, адреса, руководитель</small></span><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <button type="button" class="info-tile" data-open="dlg-lic"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>Лицензия</b><small>Номер, дата, перечень работ</small></span><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
-      <button type="button" class="info-tile" data-open="dlg-docs"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>Документы</b><small>9 документов для пациентов</small></span><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
+      <button type="button" class="info-tile" data-open="dlg-docs"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"/><path d="M14 3v5h5M9 13h6M9 17h4"/></svg><span><b>Документы</b><small>Нормативные акты и документы центра</small></span><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
       <button type="button" class="info-tile" data-open="dlg-org2"><svg class="ico " width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21s-7-6.1-7-11.2a7 7 0 0 1 14 0C19 14.9 12 21 12 21z"/><circle cx="12" cy="9.8" r="2.6"/></svg><span><b>Контролирующие органы</b><small>Минздрав, Росздравнадзор, Роспотребнадзор</small></span><svg class="ico " width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></button>
     </div>
   </div>
