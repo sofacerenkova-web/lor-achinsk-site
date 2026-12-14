@@ -26,10 +26,10 @@
 <link rel="icon" type="image/png" sizes="64x64" href="img/favicon.png">
 <link rel="apple-touch-icon" href="img/apple-touch-icon.png">
 <link rel="preload" as="image" type="image/webp" href="img/hero-960.webp" imagesrcset="img/hero-640.webp 640w, img/hero-960.webp 960w, img/hero-1219.webp 1219w" imagesizes="(max-width:720px) 100vw, 50vw" fetchpriority="high">
-<link rel="preconnect" href="https://fonts.googleapis.com">
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Golos+Text:wght@400;500;600;700&amp;family=Onest:wght@500;600;700&amp;display=swap" rel="stylesheet">
-<style>:root{
+<link rel="preload" href="fonts/golos-text.woff" as="font" type="font/woff" crossorigin>
+<link rel="preload" href="fonts/onest.woff" as="font" type="font/woff" crossorigin>
+<style>@font-face{font-family:"Golos Text";src:url(fonts/golos-text.woff) format("woff");font-weight:400 900;font-style:normal;font-display:swap}@font-face{font-family:Onest;src:url(fonts/onest.woff) format("woff");font-weight:100 900;font-style:normal;font-display:swap}
+:root{
   --ink:#0A1B2A; --ink-2:#3B4B58; --ink-3:#5E6E7A;
   --bg:#F3F1EC; --white:#FFFFFF; --line:#E2DED5;
   --navy:#0B3554; --navy-2:#082840; --red:#C0161E; --red-2:#9E1018;
