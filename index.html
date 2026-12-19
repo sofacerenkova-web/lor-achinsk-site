@@ -1168,11 +1168,11 @@ body.intro-on .hero-copy>*,body.intro-on .hero-media>picture img,body.intro-on .
 #methods img[src*="pari-sinus"]{mix-blend-mode:multiply}
 #methods img[src*="tonzillor-mm"],#methods img[src*="audioton.webp"]{border-radius:10px}
 /* фокус кадра */
-img[src*="osmotr-nosa.webp"]{object-position:50% 60%}
-img[src*="osmotr-gorla"]{object-position:60% 35%}
+img[src*="osmotr-nosa.webp"]{object-position:50% 50%}
+img[src*="osmotr-gorla"]{object-position:50% 50%}
 .dir img[src*="osmotr-uha-rebenok"]{object-position:55% 72%}
 img[src*="naushniki"]{object-position:50% 28%}
-img[src*="audiometr"]{object-position:58% 55%}
+img[src*="audiometr.webp"]{object-position:50% 50%}
 #methods img[src*="pari-v-kabinete"]{object-position:14% 45%}
 #methods img[src*="pari-demonstration"]{object-position:55% 35%}
 #methods img[src*="pari-rebenok"]{object-position:62% 40%}
@@ -1446,6 +1446,30 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
 .dir-pair>.dir-img{min-height:0!important;max-height:none!important;overflow:hidden}.dir-pair>.dir-img img{min-height:0!important;width:100%!important;height:100%!important;object-fit:cover}
 @media (max-width:720px){.dir-wide{padding:12px 12px 20px!important}.dir-wide-in>div:not(.dir-pair){padding:0 8px}}
 @media (max-width:720px){.timeline li{display:flex!important;flex-direction:column;gap:2px;grid-template-columns:none!important}.timeline .yr{width:auto!important;min-width:0!important}}
+
+/* v30: блок диагностики (текст врача + фото 1–4) */
+.diag{display:flex;flex-direction:column;gap:24px;margin:0 0 48px}
+.diag-row{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px;display:grid;gap:24px;align-items:center}
+.diag-endo{grid-template-columns:minmax(0,1fr)}
+.diag-text{margin:0;font-size:18px;line-height:28px;color:var(--ink)}
+.diag-text p{margin:0 0 12px}.diag-text p:last-child{margin:0}
+.diag-note{color:var(--ink-2)}
+.diag-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.diag-ph{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
+.diag-ph img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block;background:#EDE7DC}
+.diag-ph figcaption{font-size:14px;line-height:20px;color:var(--ink-2)}
+.diag-audio{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
+img[src*="diag-otoskopiya"]{object-position:50% 70%}
+img[src*="diag-rinoskopiya"],img[src*="diag-faringoskopiya"]{object-position:55% 45%}
+img[src*="diag-audiometriya"]{object-position:50% 30%}
+@media (max-width:720px){
+ .diag-row{padding:16px;gap:16px;border-radius:20px}
+ .diag-text{font-size:16px;line-height:24px}
+ .diag-photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
+ .diag-ph figcaption{font-size:12px;line-height:16px}
+ .diag-audio{grid-template-columns:minmax(0,1fr)}
+ .diag-audio .diag-ph img{aspect-ratio:4/3;object-position:50% 40%}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://lor-centre.ru/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://lor-centre.ru/", "logo": "https://lor-centre.ru/img/logo.png", "image": "https://lor-centre.ru/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://lor-centre.ru/#senova"}, "hasOfferCatalog": {"@id": "https://lor-centre.ru/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://lor-centre.ru/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, оториноларинголог‑сурдолог", "medicalSpecialty": "Otolaryngologic", "image": "https://lor-centre.ru/img/senova.jpg", "worksFor": {"@id": "https://lor-centre.ru/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://lor-centre.ru/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://lor-centre.ru/#website", "url": "https://lor-centre.ru/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://lor-centre.ru/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1538,29 +1562,36 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
 <!-- DIRECTIONS -->
 <section class="section" id="directions">
   <div class="container">
-    <div class="sec-head reveal"><h2 class="h2">Что мы лечим</h2><p class="lead">Консервативное лечение заболеваний уха, носа и глотки у взрослых и детей с рождения. Приём по предварительной записи.</p></div>
+    <div class="sec-head reveal"><h2 class="h2">Что мы лечим</h2><p class="lead">В центре проводится консервативное лечение ЛОР‑органов с применением инновационных технологий и современных аппаратных методик.</p></div>
+<div class="diag reveal">
+ <div class="diag-row diag-endo">
+  <p class="diag-text">Осмотр и диагностика проводятся с помощью видеоэндоскопического оборудования: отоскопия (отоскоп), риноскопия (риноскоп), фарингоскопия, прямая ларингоскопия (ларингоскоп).</p>
+  <div class="diag-photos"><figure class="diag-ph"><img src="img/diag-otoskopiya.webp" alt="Отоскопия у ребёнка: осмотр уха с выводом изображения на экран" width="865" height="1160" loading="lazy"><figcaption>Отоскопия</figcaption></figure><figure class="diag-ph"><img src="img/diag-rinoskopiya.webp" alt="Риноскопия: эндоскопический осмотр носа" width="865" height="1160" loading="lazy"><figcaption>Риноскопия</figcaption></figure><figure class="diag-ph"><img src="img/diag-faringoskopiya.webp" alt="Фарингоскопия и ларингоскопия: осмотр глотки и гортани" width="865" height="1160" loading="lazy"><figcaption>Фарингоскопия, ларингоскопия</figcaption></figure></div>
+ </div>
+ <div class="diag-row diag-audio">
+  <figure class="diag-ph"><img src="img/diag-audiometriya.webp" alt="Исследование слуха на аудиометре: пациент в сурдокамере" width="865" height="1160" loading="lazy"><figcaption>Аудиометрия в сурдокамере</figcaption></figure>
+  <div class="diag-text"><p>Исследование слуха на двухканальном аудиометре (аудиограмма) в сурдокамере (шумоизоляционная кабина) с последующей консультацией отоларинголога‑сурдолога (взрослые и дети с 7 лет).</p><p>Исследование вестибулярного аппарата на кресле Барани.</p><p class="diag-note">Приём осуществляется по предварительной записи.</p></div>
+ </div>
+</div>
     <div class="dir-grid">
       <article class="dir t-navy reveal">
-        <figure class="dir-img"><img src="img/osmotr-uha-rebenok.webp" alt="Осмотр уха у ребёнка с выводом изображения на экран" width="1086" height="1448" loading="lazy"></figure>
         <div class="dir-top"><img class="lico lico-40" src="img/icon-ear.webp" alt="" width="160" height="160"></div>
         <h3>Ухо и слух</h3>
         <ul class="dlist"><li>Острые и хронические средние отиты</li><li>Наружные отиты</li><li>Экссудативные отиты</li><li>Нейросенсорная тугоухость</li><li>Ушные шумы</li><li>Евстахииты</li><li>Серные пробки</li></ul>
       </article>
       <article class="dir t-yellow reveal">
-        <figure class="dir-img"><img src="img/osmotr-nosa.webp" alt="Эндоскопический осмотр носа" width="1161" height="1354" loading="lazy"></figure>
         <div class="dir-top"><img class="lico lico-40" src="img/icon-nose.webp" alt="" width="160" height="160"></div>
         <h3>Нос и околоносовые пазухи</h3>
         <ul class="dlist"><li>Острые и хронические синуситы: гайморит, фронтит, этмоидит, сфеноидит</li><li>Аллергические и вазомоторные риниты</li><li>Аденоидиты</li><li>Носовые кровотечения</li></ul>
       </article>
       <article class="dir t-green reveal">
-        <figure class="dir-img"><img src="img/osmotr-gorla.webp" alt="Осмотр глотки" width="1200" height="712" loading="lazy"></figure>
         <div class="dir-top"><img class="lico lico-40" src="img/icon-throat.webp" alt="" width="160" height="160"></div>
         <h3>Глотка и гортань</h3>
         <ul class="dlist"><li>Хронический тонзиллит</li><li>Хронический фарингит</li><li>Ларинготрахеиты</li><li>Лимфадениты</li></ul>
       </article>
       <article class="dir dir-wide t-white reveal">
         <div class="dir-wide-in">
-          <div class="dir-pair"><figure class="dir-img dir-img-wide"><img src="img/naushniki.webp" alt="Исследование слуха у ребёнка" width="1086" height="1448" loading="lazy"></figure><figure class="dir-img dir-img-wide"><img src="img/audiometr.webp" alt="Аудиометр" width="1200" height="900" loading="lazy"></figure></div>
+          <div class="dir-pair"><figure class="dir-img dir-img-wide"><img src="img/naushniki.webp" alt="Исследование слуха у ребёнка" width="1086" height="1448" loading="lazy"></figure><figure class="dir-img dir-img-wide"><img src="img/kabinet-audiometrii.webp" alt="Кабинет аудиометрии" width="1200" height="900" loading="lazy"></figure></div>
           <div><div class="dir-top"><svg class="ico " width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 12h3l2-5 3 10 3-12 2 7h5"/></svg></div><h3>Сурдология и аудиология</h3><p>Приём врача оториноларинголога‑сурдолога, исследование слуха и вестибулярного аппарата.</p></div>
           <ul class="mini-prices">
             <li><span>Аудиометрия без консультации сурдолога</span><b>2 000 ₽</b></li>
