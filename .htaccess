@@ -1,0 +1,3 @@
+RewriteEngine On
+RewriteCond %{HTTP_HOST} ^www\.lor-centre\.ru$ [NC]
+RewriteRule ^(.*)$ https://lor-centre.ru/$1 [R=301,L]
