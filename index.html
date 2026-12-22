@@ -1447,29 +1447,6 @@ html.a11y .hero-media,html.a11y .hero-media img{max-height:45vh}
 @media (max-width:720px){.dir-wide{padding:12px 12px 20px!important}.dir-wide-in>div:not(.dir-pair){padding:0 8px}}
 @media (max-width:720px){.timeline li{display:flex!important;flex-direction:column;gap:2px;grid-template-columns:none!important}.timeline .yr{width:auto!important;min-width:0!important}}
 
-/* v30: блок диагностики (текст врача + фото 1–4) */
-.diag{display:flex;flex-direction:column;gap:24px;margin:0 0 48px}
-.diag-row{background:var(--white);border:1px solid var(--line);border-radius:24px;padding:24px;display:grid;gap:24px;align-items:center}
-.diag-endo{grid-template-columns:minmax(0,1fr)}
-.diag-text{margin:0;font-size:18px;line-height:28px;color:var(--ink)}
-.diag-text p{margin:0 0 12px}.diag-text p:last-child{margin:0}
-.diag-note{color:var(--ink-2)}
-.diag-photos{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
-.diag-ph{margin:0;display:flex;flex-direction:column;gap:8px;min-width:0}
-.diag-ph img{width:100%;height:auto;aspect-ratio:3/4;object-fit:cover;border-radius:16px;display:block;background:#EDE7DC}
-.diag-ph figcaption{font-size:14px;line-height:20px;color:var(--ink-2)}
-.diag-audio{grid-template-columns:minmax(0,280px) minmax(0,1fr)}
-img[src*="diag-otoskopiya"]{object-position:50% 70%}
-img[src*="diag-rinoskopiya"],img[src*="diag-faringoskopiya"]{object-position:55% 45%}
-img[src*="diag-audiometriya"]{object-position:50% 30%}
-@media (max-width:720px){
- .diag-row{padding:16px;gap:16px;border-radius:20px}
- .diag-text{font-size:16px;line-height:24px}
- .diag-photos{grid-template-columns:repeat(3,minmax(0,1fr));gap:8px}
- .diag-ph figcaption{font-size:12px;line-height:16px}
- .diag-audio{grid-template-columns:minmax(0,1fr)}
- .diag-audio .diag-ph img{aspect-ratio:4/3;object-position:50% 40%}
-}
 
 /* v31: мобильное удобство */
 .timeline:not(.open) li.more{display:none!important}
@@ -1480,7 +1457,7 @@ img[src*="diag-audiometriya"]{object-position:50% 30%}
  .a11y-btn{width:40px;height:40px}
  footer li a,footer .f-col a{display:inline-block;padding:7px 0}
  footer ul{gap:0!important}
- .diag-ph figcaption,.b-cap,.gcap{font-size:13px;line-height:18px}
+ .b-cap,.gcap{font-size:13px;line-height:18px}
  .dlist li{font-size:16px;line-height:24px}
  .faq-q{min-height:56px}
  html{scroll-padding-top:96px}
@@ -1494,6 +1471,36 @@ img[src*="diag-audiometriya"]{object-position:50% 30%}
 .book-pg:hover img{transform:translateY(-2px)}
 .book-pg:focus-visible{outline:2px solid #1F5C59;outline-offset:4px;border-radius:8px}
 @media (max-width:720px){.book{grid-template-columns:minmax(0,1fr);gap:24px}}
+
+/* v33: диагностика — редакционный блок */
+.diag{display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:56px;align-items:center;margin:8px 0 72px}
+.diag-list{list-style:none;margin:0;padding:0;display:flex;flex-direction:column;gap:28px}
+.diag-list li{display:grid;grid-template-columns:48px minmax(0,1fr);gap:16px;align-items:start}
+.diag-ic{width:48px;height:48px;border-radius:50%;background:#E3EEEC;color:#1F5C59;display:flex;align-items:center;justify-content:center}
+.diag-list h3{margin:2px 0 6px;font:600 18px/26px "Golos Text",sans-serif;color:var(--ink)}
+.diag-list p{margin:0;font-size:16px;line-height:24px;color:var(--ink-2);text-wrap:pretty}
+.diag-note{margin:32px 0 0;padding-top:24px;border-top:1px solid var(--line);font-size:16px;line-height:24px;color:var(--ink-2)}
+.diag-note a{color:var(--ink);font-weight:600;text-decoration:none;white-space:nowrap}
+.diag-note a:hover{color:#1F5C59}
+.diag-media{display:grid;grid-template-columns:minmax(0,3fr) minmax(0,2fr);grid-template-rows:repeat(2,minmax(0,1fr));gap:12px;height:540px}
+.dm{position:relative;margin:0;border-radius:20px;overflow:hidden;background:#EDE7DC}
+.dm-main{grid-row:1/3}
+.dm img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;display:block}
+.dm figcaption{white-space:nowrap;position:absolute;left:12px;bottom:12px;padding:4px 12px;border-radius:999px;background:rgba(255,255,255,.92);color:var(--ink);font-size:13px;line-height:20px;font-weight:500}
+img[src*="diag-otoskopiya"]{object-position:50% 55%}
+img[src*="diag-faringoskopiya"]{object-position:55% 40%}
+img[src*="diag-audiometriya"]{object-position:50% 30%}
+@media (max-width:960px){.diag{grid-template-columns:minmax(0,1fr);gap:32px}.diag-media{height:460px}}
+@media (max-width:720px){
+ .diag{margin:0 0 48px}
+ .diag-list{gap:20px}
+ .diag-list li{grid-template-columns:40px minmax(0,1fr);gap:12px}
+ .diag-ic{width:40px;height:40px}
+ .diag-list h3{font-size:17px;line-height:24px}
+ .diag-media{height:360px;gap:8px}
+ .dm{border-radius:16px}
+ .dm figcaption{left:8px;bottom:8px;font-size:12px;padding:2px 10px}
+}
 </style>
 <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "MedicalClinic", "@id": "https://lor-centre.ru/#clinic", "name": "Центр ЛОР Ирины Сеновой", "legalName": "ООО «Фарм сервис»", "url": "https://lor-centre.ru/", "logo": "https://lor-centre.ru/img/logo.png", "image": "https://lor-centre.ru/img/og-image.jpg", "medicalSpecialty": "Otolaryngologic", "telephone": ["+7-908-215-92-11", "+7-39151-5-92-11"], "email": "farmservis69@mail.ru", "taxID": "2443045036", "priceRange": "300–5000 ₽", "currenciesAccepted": "RUB", "isAcceptingNewPatients": true, "address": {"@type": "PostalAddress", "streetAddress": "1-й микрорайон, зд. 30А, ТЦ «Сапфир», 2 этаж", "addressLocality": "Ачинск", "addressRegion": "Красноярский край", "postalCode": "662150", "addressCountry": "RU"}, "openingHoursSpecification": [{"@type": "OpeningHoursSpecification", "dayOfWeek": ["Tuesday", "Wednesday", "Friday"], "opens": "10:00", "closes": "17:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Thursday", "opens": "12:00", "closes": "19:00"}, {"@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00"}], "employee": {"@id": "https://lor-centre.ru/#senova"}, "hasOfferCatalog": {"@id": "https://lor-centre.ru/#services"}}, {"@type": ["Person", "Physician"], "@id": "https://lor-centre.ru/#senova", "name": "Сенова Ирина Александровна", "jobTitle": "Врач‑оториноларинголог, оториноларинголог‑сурдолог", "medicalSpecialty": "Otolaryngologic", "image": "https://lor-centre.ru/img/senova.jpg", "worksFor": {"@id": "https://lor-centre.ru/#clinic"}}, {"@type": "OfferCatalog", "@id": "https://lor-centre.ru/#services", "name": "Услуги Центра ЛОР Ирины Сеновой", "itemListElement": [{"@type": "Offer", "price": 2500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный эндоскопический осмотр ЛОР"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Повторный приём ЛОР"}}, {"@type": "Offer", "price": 4000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Первичный приём сурдолога с аудиометрией"}}, {"@type": "Offer", "price": 2000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Аудиометрия"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Удаление серной пробки"}}, {"@type": "Offer", "price": 1000, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Промывание по Проетцу («Кукушка»)"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Продувание слуховых труб по Политцеру"}}, {"@type": "Offer", "price": 700, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Санация лакун миндалин"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Лазеротерапия ЛОР‑органов"}}, {"@type": "Offer", "price": 500, "priceCurrency": "RUB", "itemOffered": {"@type": "MedicalProcedure", "name": "Ингаляции «Пари Синус»"}}]}, {"@type": "WebSite", "@id": "https://lor-centre.ru/#website", "url": "https://lor-centre.ru/", "name": "Центр ЛОР Ирины Сеновой", "inLanguage": "ru", "publisher": {"@id": "https://lor-centre.ru/#clinic"}}]}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "Нужно ли записываться заранее?", "acceptedAnswer": {"@type": "Answer", "text": "Да, приём по предварительной записи. Телефоны: +7 908 215‑92‑11, 8 (39151) 5‑92‑11."}}, {"@type": "Question", "name": "С какого возраста принимаете детей?", "acceptedAnswer": {"@type": "Answer", "text": "Взрослых и детей с рождения (0+). Возраст для аппаратных процедур указан в прейскуранте у каждой процедуры."}}, {"@type": "Question", "name": "Сколько стоит первичный приём?", "acceptedAnswer": {"@type": "Answer", "text": "Первичный эндоскопический осмотр ЛОР: 2 500 ₽ на 1 человека, 4 000 ₽ на семью из 2 человек, 5 000 ₽ на семью из 3 человек. Первичный осмотр ЛОР с процедурой: 3 500 ₽."}}, {"@type": "Question", "name": "Входят ли лекарства в стоимость?", "acceptedAnswer": {"@type": "Answer", "text": "Цены на манипуляции указаны с учётом стоимости медикаментов, на процедуры «Аудиотон», «Тонзиллор‑ММ» и «Пари Синус» с учётом лекарственных препаратов. В процедурном кабинете цена включает расходные материалы и физиологический раствор для инфузий."}}, {"@type": "Question", "name": "У меня есть своя аудиограмма. Это учитывается?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Первичный приём сурдолога со своей аудиограммой стоит 3 000 ₽, с аудиометрией 4 000 ₽."}}, {"@type": "Question", "name": "Делаете ли осмотр перед плановой операцией?", "acceptedAnswer": {"@type": "Answer", "text": "Да. Осмотр ЛОР для планового оперативного лечения: 1 000 ₽, с прямой ларингоскопией 2 500 ₽."}}, {"@type": "Question", "name": "Можно ли лечиться по полису ОМС?", "acceptedAnswer": {"@type": "Answer", "text": "Услуги центра платные. Бесплатную медицинскую помощь можно получить по Программе госгарантий в организациях, которые в ней участвуют."}}]}</script>
@@ -1588,16 +1595,21 @@ img[src*="diag-audiometriya"]{object-position:50% 30%}
   <div class="container">
     <div class="sec-head reveal"><h2 class="h2">Что мы лечим</h2><p class="lead">В центре проводится консервативное лечение ЛОР‑органов с применением инновационных технологий и современных аппаратных методик.</p></div>
 <div class="diag reveal">
- <div class="diag-row diag-endo">
-  <p class="diag-text">Осмотр и диагностика проводятся с помощью видеоэндоскопического оборудования: отоскопия (отоскоп), риноскопия (риноскоп), фарингоскопия, прямая ларингоскопия (ларингоскоп).</p>
-  <div class="diag-photos"><figure class="diag-ph"><img src="img/diag-otoskopiya.webp" alt="Отоскопия у ребёнка: осмотр уха с выводом изображения на экран" width="865" height="1160" loading="lazy"><figcaption>Отоскопия</figcaption></figure><figure class="diag-ph"><img src="img/diag-rinoskopiya.webp" alt="Риноскопия: эндоскопический осмотр носа" width="865" height="1160" loading="lazy"><figcaption>Риноскопия</figcaption></figure><figure class="diag-ph"><img src="img/diag-faringoskopiya.webp" alt="Фарингоскопия и ларингоскопия: осмотр глотки и гортани" width="865" height="1160" loading="lazy"><figcaption>Фарингоскопия, ларингоскопия</figcaption></figure></div>
- </div>
- <div class="diag-row diag-audio">
-  <figure class="diag-ph"><img src="img/diag-audiometriya.webp" alt="Исследование слуха на аудиометре: пациент в сурдокамере" width="865" height="1160" loading="lazy"><figcaption>Аудиометрия в сурдокамере</figcaption></figure>
-  <div class="diag-text"><p>Исследование слуха на двухканальном аудиометре (аудиограмма) в сурдокамере (шумоизоляционная кабина) с последующей консультацией отоларинголога‑сурдолога (взрослые и дети с 7 лет).</p><p>Исследование вестибулярного аппарата на кресле Барани.</p><p class="diag-note">Приём осуществляется по предварительной записи.</p></div>
- </div>
+  <div class="diag-copy">
+    <ul class="diag-list">
+      <li><span class="diag-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="13" height="10" rx="2"/><path d="M16 9l5-2v8l-5-2"/><path d="M8 19h5"/></svg></span><div><h3>Видеоэндоскопический осмотр</h3><p>Осмотр и диагностика проводятся с помощью видеоэндоскопического оборудования: отоскопия (отоскоп), риноскопия (риноскоп), фарингоскопия, прямая ларингоскопия (ларингоскоп).</p></div></li>
+      <li><span class="diag-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 14v-2a8 8 0 0 1 16 0v2"/><rect x="3" y="14" width="4" height="6" rx="1.5"/><rect x="17" y="14" width="4" height="6" rx="1.5"/></svg></span><div><h3>Исследование слуха</h3><p>На двухканальном аудиометре (аудиограмма) в сурдокамере (шумоизоляционная кабина) с последующей консультацией отоларинголога‑сурдолога (взрослые и дети с 7 лет).</p></div></li>
+      <li><span class="diag-ic" aria-hidden="true"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="8"/><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/><circle cx="12" cy="12" r="1.5"/></svg></span><div><h3>Вестибулярный аппарат</h3><p>Исследование вестибулярного аппарата на кресле Барани.</p></div></li>
+    </ul>
+    <p class="diag-note">Приём осуществляется по предварительной записи: <a href="tel:+79082159211">+7 908 215‑92‑11</a></p>
+  </div>
+  <div class="diag-media">
+    <figure class="dm dm-main"><img src="img/diag-otoskopiya.webp" alt="Отоскопия у ребёнка: осмотр уха с выводом изображения на экран" width="865" height="1160" loading="lazy"><figcaption>Отоскопия</figcaption></figure>
+    <figure class="dm"><img src="img/diag-faringoskopiya.webp" alt="Риноскопия и фарингоскопия: эндоскопический осмотр с выводом изображения на экран" width="865" height="1160" loading="lazy"><figcaption>Эндоскопия</figcaption></figure>
+    <figure class="dm"><img src="img/diag-audiometriya.webp" alt="Исследование слуха на аудиометре: пациент в сурдокамере" width="865" height="1082" loading="lazy"><figcaption>Аудиометрия</figcaption></figure>
+  </div>
 </div>
-    <div class="dir-grid">
+<div class="dir-grid">
       <article class="dir t-navy reveal">
         <div class="dir-top"><img class="lico lico-40" src="img/icon-ear.webp" alt="" width="160" height="160"></div>
         <h3>Ухо и слух</h3>
